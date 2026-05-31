@@ -1,0 +1,35 @@
+{
+  "quotes": [
+    {
+      "id": "1",
+      "text": "May the Force be with you.",
+      "author": "Star Wars",
+      "category": "sci-fi"
+    },
+    {
+      "id": "2",
+      "text": "Life is like a box of chocolates.",
+      "author": "Forrest Gump",
+      "category": "drama"
+    },
+    {
+      "id": "3",
+      "text": "To infinity and beyond!",
+      "author": "Buzz Lightyear",
+      "category": "animation"
+    },
+    {
+      "text": "привет мир ",
+      "author": "я ",
+      "category": "123454",
+      "id": "5-TReP7gB54"
+    },
+    {
+      "text": "1",
+      "author": "1",
+      "category": "1",
+      "id": "6vSY_0VaPfo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
